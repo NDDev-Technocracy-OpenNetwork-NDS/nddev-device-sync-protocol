@@ -27,6 +27,6 @@ jobs:
       node-version: "26.13.1"
       rust-version: "1.100.0"
       rust-components: "clippy,rustfmt"
-      dart-version: "3.13.5"
-      tools: cargo-nextest@0.9.151
+      dart-version: "3.14.1"
+      tools: cargo-nextest@0.9.152
       tool-assets: .github/ci-tools.json
