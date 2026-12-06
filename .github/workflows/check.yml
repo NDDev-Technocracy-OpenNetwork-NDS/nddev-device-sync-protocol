@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   shared:
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@ce059f3ab4818c06a3edbfe1082eca7846cf5c17 # v0.6.183
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@142ce870e362e0330cdd2f431e016c46faf8b76e # v0.6.200
     with:
       hosted-runner: ubuntu-26.04
       timeout-minutes: 20
@@ -25,7 +25,7 @@ jobs:
       python-version: "3.15.2"
       bun-version: "1.4.5"
       node-version: "26.13.1"
-      rust-version: "1.100.0"
+      rust-version: "1.100.1"
       rust-components: "clippy,rustfmt"
       dart-version: "3.14.1"
       tools: cargo-nextest@0.9.152

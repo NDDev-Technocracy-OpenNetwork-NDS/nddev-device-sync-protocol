@@ -20,7 +20,7 @@ jobs:
       contents: read
       actions: read
     steps:
-      - uses: NDDev-Technocracy-OpenNetwork/nddev-ci/actions/qualify@ce059f3ab4818c06a3edbfe1082eca7846cf5c17 # v0.6.183
+      - uses: NDDev-Technocracy-OpenNetwork/nddev-ci/actions/qualify@142ce870e362e0330cdd2f431e016c46faf8b76e # v0.6.200
         with:
           check-workflow: check.yml
           wait-minutes: "0"
